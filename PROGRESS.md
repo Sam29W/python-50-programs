@@ -31,16 +31,16 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## 03-data-structures (programs 21–30) — Medium
 
-- [ ] 21. list-operations — `03-data-structures/21-list-operations/`
-- [ ] 22. common-elements-in-two-lists — `03-data-structures/22-common-elements-in-two-lists/`
-- [ ] 23. bubble-sort — `03-data-structures/23-bubble-sort/`
-- [ ] 24. binary-search-on-sorted-list — `03-data-structures/24-binary-search-on-sorted-list/`
-- [ ] 25. find-largest-and-smallest-in-list — `03-data-structures/25-find-largest-and-smallest-in-list/`
-- [ ] 26. remove-duplicates-from-list — `03-data-structures/26-remove-duplicates-from-list/`
-- [ ] 27. merge-two-lists — `03-data-structures/27-merge-two-lists/`
-- [ ] 28. dictionary-contact-book — `03-data-structures/28-dictionary-contact-book/`
-- [ ] 29. word-frequency-counter — `03-data-structures/29-word-frequency-counter/`
-- [ ] 30. set-operations — `03-data-structures/30-set-operations/`
+- [x] 21. list-operations — `03-data-structures/21-list-operations/`
+- [x] 22. common-elements-in-two-lists — `03-data-structures/22-common-elements-in-two-lists/`
+- [x] 23. bubble-sort — `03-data-structures/23-bubble-sort/`
+- [x] 24. binary-search-on-sorted-list — `03-data-structures/24-binary-search-on-sorted-list/`
+- [x] 25. find-largest-and-smallest-in-list — `03-data-structures/25-find-largest-and-smallest-in-list/`
+- [x] 26. remove-duplicates-from-list — `03-data-structures/26-remove-duplicates-from-list/`
+- [x] 27. merge-two-lists — `03-data-structures/27-merge-two-lists/`
+- [x] 28. dictionary-contact-book — `03-data-structures/28-dictionary-contact-book/`
+- [x] 29. word-frequency-counter — `03-data-structures/29-word-frequency-counter/`
+- [x] 30. set-operations — `03-data-structures/30-set-operations/`
 
 ## 04-files-and-oop (programs 31–40) — Medium
 
@@ -70,7 +70,7 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## Status
 
-Completed: 20 / 50
+Completed: 30 / 50
 Blocked: none
 
 No two programs solve the same problem or are minor variations of each other
