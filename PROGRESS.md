@@ -1,0 +1,77 @@
+# Progress — python-50-programs
+
+50 unique Python programs, easy → intermediate. Tick each box as its program is
+completed (main.py tested + README.md written + committed + pushed).
+
+## 01-basics (programs 01–10) — Easy
+
+- [x] 01. temperature-converter — `01-basics/01-temperature-converter/`
+- [ ] 02. simple-calculator — `01-basics/02-simple-calculator/`
+- [ ] 03. circle-area-circumference — `01-basics/03-circle-area-circumference/`
+- [ ] 04. leap-year-checker — `01-basics/04-leap-year-checker/`
+- [ ] 05. number-sign-classifier — `01-basics/05-number-sign-classifier/`
+- [ ] 06. age-in-days — `01-basics/06-age-in-days/`
+- [ ] 07. swap-two-numbers — `01-basics/07-swap-two-numbers/`
+- [ ] 08. kilometer-to-miles — `01-basics/08-kilometer-to-miles/`
+- [ ] 09. average-of-three-numbers — `01-basics/09-average-of-three-numbers/`
+- [ ] 10. odd-or-even — `01-basics/10-odd-or-even/`
+
+## 02-logic-and-loops (programs 11–20) — Easy / Medium
+
+- [ ] 11. factorial-calculator — `02-logic-and-loops/11-factorial-calculator/`
+- [ ] 12. fibonacci-sequence — `02-logic-and-loops/12-fibonacci-sequence/`
+- [ ] 13. multiplication-table — `02-logic-and-loops/13-multiplication-table/`
+- [ ] 14. prime-number-checker — `02-logic-and-loops/14-prime-number-checker/`
+- [ ] 15. reverse-a-number — `02-logic-and-loops/15-reverse-a-number/`
+- [ ] 16. sum-of-digits — `02-logic-and-loops/16-sum-of-digits/`
+- [ ] 17. count-vowels-consonants — `02-logic-and-loops/17-count-vowels-consonants/`
+- [ ] 18. palindrome-checker — `02-logic-and-loops/18-palindrome-checker/`
+- [ ] 19. armstrong-number-checker — `02-logic-and-loops/19-armstrong-number-checker/`
+- [ ] 20. greatest-of-three-numbers — `02-logic-and-loops/20-greatest-of-three-numbers/`
+
+## 03-data-structures (programs 21–30) — Medium
+
+- [ ] 21. list-operations — `03-data-structures/21-list-operations/`
+- [ ] 22. common-elements-in-two-lists — `03-data-structures/22-common-elements-in-two-lists/`
+- [ ] 23. bubble-sort — `03-data-structures/23-bubble-sort/`
+- [ ] 24. binary-search-on-sorted-list — `03-data-structures/24-binary-search-on-sorted-list/`
+- [ ] 25. find-largest-and-smallest-in-list — `03-data-structures/25-find-largest-and-smallest-in-list/`
+- [ ] 26. remove-duplicates-from-list — `03-data-structures/26-remove-duplicates-from-list/`
+- [ ] 27. merge-two-lists — `03-data-structures/27-merge-two-lists/`
+- [ ] 28. dictionary-contact-book — `03-data-structures/28-dictionary-contact-book/`
+- [ ] 29. word-frequency-counter — `03-data-structures/29-word-frequency-counter/`
+- [ ] 30. set-operations — `03-data-structures/30-set-operations/`
+
+## 04-files-and-oop (programs 31–40) — Medium
+
+- [ ] 31. write-and-read-text-file — `04-files-and-oop/31-write-and-read-text-file/`
+- [ ] 32. copy-file-contents — `04-files-and-oop/32-copy-file-contents/`
+- [ ] 33. count-lines-words-characters — `04-files-and-oop/33-count-lines-words-characters/`
+- [ ] 34. append-daily-logs — `04-files-and-oop/34-append-daily-logs/`
+- [ ] 35. bank-account-class — `04-files-and-oop/35-bank-account-class/`
+- [ ] 36. student-record-class — `04-files-and-oop/36-student-record-class/`
+- [ ] 37. library-system-class — `04-files-and-oop/37-library-system-class/`
+- [ ] 38. simple-atm-class — `04-files-and-oop/38-simple-atm-class/`
+- [ ] 39. todo-list-persistent — `04-files-and-oop/39-todo-list-persistent/`
+- [ ] 40. expense-tracker — `04-files-and-oop/40-expense-tracker/`
+
+## 05-mini-projects (programs 41–50) — Medium
+
+- [ ] 41. number-guessing-game — `05-mini-projects/41-number-guessing-game/`
+- [ ] 42. rock-paper-scissors-game — `05-mini-projects/42-rock-paper-scissors-game/`
+- [ ] 43. dice-roller-simulator — `05-mini-projects/43-dice-roller-simulator/`
+- [ ] 44. quiz-game — `05-mini-projects/44-quiz-game/`
+- [ ] 45. contact-manager — `05-mini-projects/45-contact-manager/`
+- [ ] 46. password-generator — `05-mini-projects/46-password-generator/`
+- [ ] 47. binary-to-decimal-converter — `05-mini-projects/47-binary-to-decimal-converter/`
+- [ ] 48. tip-and-split-bill-calculator — `05-mini-projects/48-tip-and-split-bill-calculator/`
+- [ ] 49. countdown-timer — `05-mini-projects/49-countdown-timer/`
+- [ ] 50. personal-diary-app — `05-mini-projects/50-personal-diary-app/`
+
+## Status
+
+Completed: 0 / 50
+Blocked: none
+
+No two programs solve the same problem or are minor variations of each other
+(verified against the full list above). Standard library only, Python 3.
