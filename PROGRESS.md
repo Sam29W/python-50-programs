@@ -6,7 +6,7 @@ completed (main.py tested + README.md written + committed + pushed).
 ## 01-basics (programs 01–10) — Easy
 
 - [x] 01. temperature-converter — `01-basics/01-temperature-converter/`
-- [ ] 02. simple-calculator — `01-basics/02-simple-calculator/`
+- [x] 02. simple-calculator — `01-basics/02-simple-calculator/`
 - [ ] 03. circle-area-circumference — `01-basics/03-circle-area-circumference/`
 - [ ] 04. leap-year-checker — `01-basics/04-leap-year-checker/`
 - [ ] 05. number-sign-classifier — `01-basics/05-number-sign-classifier/`
