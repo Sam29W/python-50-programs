@@ -18,16 +18,16 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## 02-logic-and-loops (programs 11–20) — Easy / Medium
 
-- [ ] 11. factorial-calculator — `02-logic-and-loops/11-factorial-calculator/`
-- [ ] 12. fibonacci-sequence — `02-logic-and-loops/12-fibonacci-sequence/`
-- [ ] 13. multiplication-table — `02-logic-and-loops/13-multiplication-table/`
-- [ ] 14. prime-number-checker — `02-logic-and-loops/14-prime-number-checker/`
-- [ ] 15. reverse-a-number — `02-logic-and-loops/15-reverse-a-number/`
-- [ ] 16. sum-of-digits — `02-logic-and-loops/16-sum-of-digits/`
-- [ ] 17. count-vowels-consonants — `02-logic-and-loops/17-count-vowels-consonants/`
-- [ ] 18. palindrome-checker — `02-logic-and-loops/18-palindrome-checker/`
-- [ ] 19. armstrong-number-checker — `02-logic-and-loops/19-armstrong-number-checker/`
-- [ ] 20. greatest-of-three-numbers — `02-logic-and-loops/20-greatest-of-three-numbers/`
+- [x] 11. factorial-calculator — `02-logic-and-loops/11-factorial-calculator/`
+- [x] 12. fibonacci-sequence — `02-logic-and-loops/12-fibonacci-sequence/`
+- [x] 13. multiplication-table — `02-logic-and-loops/13-multiplication-table/`
+- [x] 14. prime-number-checker — `02-logic-and-loops/14-prime-number-checker/`
+- [x] 15. reverse-a-number — `02-logic-and-loops/15-reverse-a-number/`
+- [x] 16. sum-of-digits — `02-logic-and-loops/16-sum-of-digits/`
+- [x] 17. count-vowels-consonants — `02-logic-and-loops/17-count-vowels-consonants/`
+- [x] 18. palindrome-checker — `02-logic-and-loops/18-palindrome-checker/`
+- [x] 19. armstrong-number-checker — `02-logic-and-loops/19-armstrong-number-checker/`
+- [x] 20. greatest-of-three-numbers — `02-logic-and-loops/20-greatest-of-three-numbers/`
 
 ## 03-data-structures (programs 21–30) — Medium
 
@@ -70,7 +70,7 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## Status
 
-Completed: 0 / 50
+Completed: 20 / 50
 Blocked: none
 
 No two programs solve the same problem or are minor variations of each other
