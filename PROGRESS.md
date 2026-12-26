@@ -7,14 +7,14 @@ completed (main.py tested + README.md written + committed + pushed).
 
 - [x] 01. temperature-converter — `01-basics/01-temperature-converter/`
 - [x] 02. simple-calculator — `01-basics/02-simple-calculator/`
-- [ ] 03. circle-area-circumference — `01-basics/03-circle-area-circumference/`
-- [ ] 04. leap-year-checker — `01-basics/04-leap-year-checker/`
-- [ ] 05. number-sign-classifier — `01-basics/05-number-sign-classifier/`
-- [ ] 06. age-in-days — `01-basics/06-age-in-days/`
-- [ ] 07. swap-two-numbers — `01-basics/07-swap-two-numbers/`
-- [ ] 08. kilometer-to-miles — `01-basics/08-kilometer-to-miles/`
-- [ ] 09. average-of-three-numbers — `01-basics/09-average-of-three-numbers/`
-- [ ] 10. odd-or-even — `01-basics/10-odd-or-even/`
+- [x] 03. circle-area-circumference — `01-basics/03-circle-area-circumference/`
+- [x] 04. leap-year-checker — `01-basics/04-leap-year-checker/`
+- [x] 05. number-sign-classifier — `01-basics/05-number-sign-classifier/`
+- [x] 06. age-in-days — `01-basics/06-age-in-days/`
+- [x] 07. swap-two-numbers — `01-basics/07-swap-two-numbers/`
+- [x] 08. kilometer-to-miles — `01-basics/08-kilometer-to-miles/`
+- [x] 09. average-of-three-numbers — `01-basics/09-average-of-three-numbers/`
+- [x] 10. odd-or-even — `01-basics/10-odd-or-even/`
 
 ## 02-logic-and-loops (programs 11–20) — Easy / Medium
 
