@@ -44,16 +44,16 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## 04-files-and-oop (programs 31–40) — Medium
 
-- [ ] 31. write-and-read-text-file — `04-files-and-oop/31-write-and-read-text-file/`
-- [ ] 32. copy-file-contents — `04-files-and-oop/32-copy-file-contents/`
-- [ ] 33. count-lines-words-characters — `04-files-and-oop/33-count-lines-words-characters/`
-- [ ] 34. append-daily-logs — `04-files-and-oop/34-append-daily-logs/`
-- [ ] 35. bank-account-class — `04-files-and-oop/35-bank-account-class/`
-- [ ] 36. student-record-class — `04-files-and-oop/36-student-record-class/`
-- [ ] 37. library-system-class — `04-files-and-oop/37-library-system-class/`
-- [ ] 38. simple-atm-class — `04-files-and-oop/38-simple-atm-class/`
-- [ ] 39. todo-list-persistent — `04-files-and-oop/39-todo-list-persistent/`
-- [ ] 40. expense-tracker — `04-files-and-oop/40-expense-tracker/`
+- [x] 31. write-and-read-text-file — `04-files-and-oop/31-write-and-read-text-file/`
+- [x] 32. copy-file-contents — `04-files-and-oop/32-copy-file-contents/`
+- [x] 33. count-lines-words-characters — `04-files-and-oop/33-count-lines-words-characters/`
+- [x] 34. append-daily-logs — `04-files-and-oop/34-append-daily-logs/`
+- [x] 35. bank-account-class — `04-files-and-oop/35-bank-account-class/`
+- [x] 36. student-record-class — `04-files-and-oop/36-student-record-class/`
+- [x] 37. library-system-class — `04-files-and-oop/37-library-system-class/`
+- [x] 38. simple-atm-class — `04-files-and-oop/38-simple-atm-class/`
+- [x] 39. todo-list-persistent — `04-files-and-oop/39-todo-list-persistent/`
+- [x] 40. expense-tracker — `04-files-and-oop/40-expense-tracker/`
 
 ## 05-mini-projects (programs 41–50) — Medium
 
@@ -70,7 +70,7 @@ completed (main.py tested + README.md written + committed + pushed).
 
 ## Status
 
-Completed: 30 / 50
+Completed: 40 / 50
 Blocked: none
 
 No two programs solve the same problem or are minor variations of each other
