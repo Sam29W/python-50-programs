@@ -105,3 +105,101 @@ Each program has its own folder with main.py and README.md, was tested with
 normal and invalid input, and was committed and pushed to
 https://github.com/Sam29W/python-50-programs
 
+## Analysis (for programs 51-100)
+
+### What the repo covers (programs 01-50)
+
+- Basic I/O, arithmetic, conditionals (01-10)
+- Loops, math sequences, simple math checks (11-20)
+- Lists, dicts, sets, bubble sort, binary search (21-30)
+- File I/O, classes/OOP, persistent apps (31-40)
+- Interactive mini-projects: games, converters, tracker, diary (41-50)
+
+Every program uses `main.py` + `README.md`, validates invalid input, handles
+EOFError, and is guarded with `if __name__ == "__main__":`.
+
+### Missing topics (to fill with 51-100)
+
+- Advanced sorting algorithms (merge sort, quick sort) — only bubble sort exists
+- Divide-and-conquer and backtracking algorithms
+- Graph algorithms (DFS, BFS, Dijkstra)
+- Dynamic programming (LCS, Kadane, coin change)
+- Linked-list based stack/queue, doubly linked list, BST, heap, trie, hash table, union-find
+- Decorators, generators, context managers, asyncio, threading
+- sqlite3 databases, TCP/UDP sockets, HTTP client/server
+- Capstone projects combining multiple topics
+
+### Bugs found
+
+None. All 50 programs were tested with normal and invalid input and committed.
+
+## Programs 51-100 (intermediate → hard)
+
+None repeat or closely resemble an existing program.
+
+### 06-algorithms (programs 51-60)
+
+- [x] 51. merge-sort — `06-algorithms/51-merge-sort/`
+- [ ] 52. quick-sort — `06-algorithms/52-quick-sort/`
+- [ ] 53. insertion-sort — `06-algorithms/53-insertion-sort/`
+- [ ] 54. selection-sort — `06-algorithms/54-selection-sort/`
+- [ ] 55. kadanes-algorithm — `06-algorithms/55-kadanes-algorithm/`
+- [ ] 56. longest-common-subsequence — `06-algorithms/56-longest-common-subsequence/`
+- [ ] 57. coin-change — `06-algorithms/57-coin-change/`
+- [ ] 58. depth-first-search — `06-algorithms/58-depth-first-search/`
+- [ ] 59. breadth-first-search — `06-algorithms/59-breadth-first-search/`
+- [ ] 60. dijkstras-shortest-path — `06-algorithms/60-dijkstras-shortest-path/`
+
+### 07-advanced-data-structures (programs 61-70)
+
+- [ ] 61. linked-list-stack — `07-advanced-data-structures/61-linked-list-stack/`
+- [ ] 62. circular-queue — `07-advanced-data-structures/62-circular-queue/`
+- [ ] 63. singly-linked-list — `07-advanced-data-structures/63-singly-linked-list/`
+- [ ] 64. doubly-linked-list — `07-advanced-data-structures/64-doubly-linked-list/`
+- [ ] 65. binary-search-tree — `07-advanced-data-structures/65-binary-search-tree/`
+- [ ] 66. min-heap-priority-queue — `07-advanced-data-structures/66-min-heap-priority-queue/`
+- [ ] 67. trie-prefix-tree — `07-advanced-data-structures/67-trie-prefix-tree/`
+- [ ] 68. hash-table-chaining — `07-advanced-data-structures/68-hash-table-chaining/`
+- [ ] 69. graph-adjacency-list — `07-advanced-data-structures/69-graph-adjacency-list/`
+- [ ] 70. disjoint-set-union — `07-advanced-data-structures/70-disjoint-set-union/`
+
+### 08-advanced-python (programs 71-80)
+
+- [ ] 71. timing-decorator — `08-advanced-python/71-timing-decorator/`
+- [ ] 72. retry-decorator — `08-advanced-python/72-retry-decorator/`
+- [ ] 73. fibonacci-generator — `08-advanced-python/73-fibonacci-generator/`
+- [ ] 74. prime-generator — `08-advanced-python/74-prime-generator/`
+- [ ] 75. file-timer-context-manager — `08-advanced-python/75-file-timer-context-manager/`
+- [ ] 76. temp-directory-context-manager — `08-advanced-python/76-temp-directory-context-manager/`
+- [ ] 77. asyncio-concurrent-tasks — `08-advanced-python/77-asyncio-concurrent-tasks/`
+- [ ] 78. asyncio-task-pool — `08-advanced-python/78-asyncio-task-pool/`
+- [ ] 79. threading-producer-consumer — `08-advanced-python/79-threading-producer-consumer/`
+- [ ] 80. threading-parallel-map — `08-advanced-python/80-threading-parallel-map/`
+
+### 09-databases-and-networking (programs 81-90)
+
+- [ ] 81. sqlite-contacts-db — `09-databases-and-networking/81-sqlite-contacts-db/`
+- [ ] 82. sqlite-products-crud — `09-databases-and-networking/82-sqlite-products-crud/`
+- [ ] 83. tcp-echo-server-client — `09-databases-and-networking/83-tcp-echo-server-client/`
+- [ ] 84. udp-local-chat — `09-databases-and-networking/84-udp-local-chat/`
+- [ ] 85. http-server-from-scratch — `09-databases-and-networking/85-http-server-from-scratch/`
+- [ ] 86. urllib-http-client — `09-databases-and-networking/86-urllib-http-client/`
+- [ ] 87. sqlite-student-db — `09-databases-and-networking/87-sqlite-student-db/`
+- [ ] 88. socket-file-transfer — `09-databases-and-networking/88-socket-file-transfer/`
+- [ ] 89. sqlite-expense-db — `09-databases-and-networking/89-sqlite-expense-db/`
+- [ ] 90. localhost-port-scanner — `09-databases-and-networking/90-localhost-port-scanner/`
+
+### 10-advanced-projects (programs 91-100)
+
+- [ ] 91. text-adventure-game — `10-advanced-projects/91-text-adventure-game/`
+- [ ] 92. text-expense-analyzer — `10-advanced-projects/92-text-expense-analyzer/`
+- [ ] 93. word-ladder-solver — `10-advanced-projects/93-word-ladder-solver/`
+- [ ] 94. simple-grep-tool — `10-advanced-projects/94-simple-grep-tool/`
+- [ ] 95. markdown-to-html-converter — `10-advanced-projects/95-markdown-to-html-converter/`
+- [ ] 96. url-shortener — `10-advanced-projects/96-url-shortener/`
+- [ ] 97. todo-cli-sqlite — `10-advanced-projects/97-todo-cli-sqlite/`
+- [ ] 98. log-file-analyzer — `10-advanced-projects/98-log-file-analyzer/`
+- [ ] 99. password-strength-checker — `10-advanced-projects/99-password-strength-checker/`
+- [ ] 100. personal-finance-dashboard — `10-advanced-projects/100-personal-finance-dashboard/`
+
+
