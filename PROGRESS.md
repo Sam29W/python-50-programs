@@ -184,7 +184,7 @@ None repeat or closely resemble an existing program.
 - [x] 84. udp-local-chat — `09-databases-and-networking/84-udp-local-chat/`
 - [x] 85. http-server-from-scratch — `09-databases-and-networking/85-http-server-from-scratch/`
 - [x] 86. urllib-http-client — `09-databases-and-networking/86-urllib-http-client/`
-- [ ] 87. sqlite-student-db — `09-databases-and-networking/87-sqlite-student-db/`
+- [x] 87. sqlite-student-db — `09-databases-and-networking/87-sqlite-student-db/`
 - [ ] 88. socket-file-transfer — `09-databases-and-networking/88-socket-file-transfer/`
 - [ ] 89. sqlite-expense-db — `09-databases-and-networking/89-sqlite-expense-db/`
 - [ ] 90. localhost-port-scanner — `09-databases-and-networking/90-localhost-port-scanner/`
