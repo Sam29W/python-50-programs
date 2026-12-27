@@ -145,10 +145,10 @@ None repeat or closely resemble an existing program.
 - [ ] 54. selection-sort — `06-algorithms/54-selection-sort/`
 - [ ] 55. kadanes-algorithm — `06-algorithms/55-kadanes-algorithm/`
 - [x] 56. longest-common-subsequence — `06-algorithms/56-longest-common-subsequence/`
-- [ ] 57. coin-change — `06-algorithms/57-coin-change/`
-- [ ] 58. depth-first-search — `06-algorithms/58-depth-first-search/`
-- [ ] 59. breadth-first-search — `06-algorithms/59-breadth-first-search/`
-- [ ] 60. dijkstras-shortest-path — `06-algorithms/60-dijkstras-shortest-path/`
+- [x] 57. coin-change — `06-algorithms/57-coin-change/`
+- [x] 58. depth-first-search — `06-algorithms/58-depth-first-search/`
+- [x] 59. breadth-first-search — `06-algorithms/59-breadth-first-search/`
+- [x] 60. dijkstras-shortest-path — `06-algorithms/60-dijkstras-shortest-path/`
 
 ### 07-advanced-data-structures (programs 61-70)
 
