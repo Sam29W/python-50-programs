@@ -178,8 +178,8 @@ None repeat or closely resemble an existing program.
 
 ### 09-databases-and-networking (programs 81-90)
 
-- [ ] 81. sqlite-contacts-db — `09-databases-and-networking/81-sqlite-contacts-db/`
-- [ ] 82. sqlite-products-crud — `09-databases-and-networking/82-sqlite-products-crud/`
+- [x] 81. sqlite-contacts-db — `09-databases-and-networking/81-sqlite-contacts-db/`
+- [x] 82. sqlite-products-crud — `09-databases-and-networking/82-sqlite-products-crud/`
 - [x] 83. tcp-echo-server-client — `09-databases-and-networking/83-tcp-echo-server-client/`
 - [x] 84. udp-local-chat — `09-databases-and-networking/84-udp-local-chat/`
 - [x] 85. http-server-from-scratch — `09-databases-and-networking/85-http-server-from-scratch/`
@@ -191,15 +191,15 @@ None repeat or closely resemble an existing program.
 
 ### 10-advanced-projects (programs 91-100)
 
-- [ ] 91. text-adventure-game — `10-advanced-projects/91-text-adventure-game/`
-- [ ] 92. text-expense-analyzer — `10-advanced-projects/92-text-expense-analyzer/`
-- [ ] 93. word-ladder-solver — `10-advanced-projects/93-word-ladder-solver/`
-- [ ] 94. simple-grep-tool — `10-advanced-projects/94-simple-grep-tool/`
-- [ ] 95. markdown-to-html-converter — `10-advanced-projects/95-markdown-to-html-converter/`
-- [ ] 96. url-shortener — `10-advanced-projects/96-url-shortener/`
-- [ ] 97. todo-cli-sqlite — `10-advanced-projects/97-todo-cli-sqlite/`
-- [ ] 98. log-file-analyzer — `10-advanced-projects/98-log-file-analyzer/`
-- [ ] 99. password-strength-checker — `10-advanced-projects/99-password-strength-checker/`
-- [ ] 100. personal-finance-dashboard — `10-advanced-projects/100-personal-finance-dashboard/`
+- [x] 91. text-adventure-game — `10-advanced-projects/91-text-adventure-game/`
+- [x] 92. text-expense-analyzer — `10-advanced-projects/92-text-expense-analyzer/`
+- [x] 93. word-ladder-solver — `10-advanced-projects/93-word-ladder-solver/`
+- [x] 94. simple-grep-tool — `10-advanced-projects/94-simple-grep-tool/`
+- [x] 95. markdown-to-html-converter — `10-advanced-projects/95-markdown-to-html-converter/`
+- [x] 96. url-shortener — `10-advanced-projects/96-url-shortener/`
+- [x] 97. todo-cli-sqlite — `10-advanced-projects/97-todo-cli-sqlite/`
+- [x] 98. log-file-analyzer — `10-advanced-projects/98-log-file-analyzer/`
+- [x] 99. password-strength-checker — `10-advanced-projects/99-password-strength-checker/`
+- [x] 100. personal-finance-dashboard — `10-advanced-projects/100-personal-finance-dashboard/`
 
 
