@@ -152,12 +152,12 @@ None repeat or closely resemble an existing program.
 
 ### 07-advanced-data-structures (programs 61-70)
 
-- [ ] 61. linked-list-stack — `07-advanced-data-structures/61-linked-list-stack/`
-- [ ] 62. circular-queue — `07-advanced-data-structures/62-circular-queue/`
-- [ ] 63. singly-linked-list — `07-advanced-data-structures/63-singly-linked-list/`
-- [ ] 64. doubly-linked-list — `07-advanced-data-structures/64-doubly-linked-list/`
-- [ ] 65. binary-search-tree — `07-advanced-data-structures/65-binary-search-tree/`
-- [ ] 66. min-heap-priority-queue — `07-advanced-data-structures/66-min-heap-priority-queue/`
+- [x] 61. linked-list-stack — `07-advanced-data-structures/61-linked-list-stack/`
+- [x] 62. circular-queue — `07-advanced-data-structures/62-circular-queue/`
+- [x] 63. singly-linked-list — `07-advanced-data-structures/63-singly-linked-list/`
+- [x] 64. doubly-linked-list — `07-advanced-data-structures/64-doubly-linked-list/`
+- [x] 65. binary-search-tree — `07-advanced-data-structures/65-binary-search-tree/`
+- [x] 66. min-heap-priority-queue — `07-advanced-data-structures/66-min-heap-priority-queue/`
 - [ ] 67. trie-prefix-tree — `07-advanced-data-structures/67-trie-prefix-tree/`
 - [ ] 68. hash-table-chaining — `07-advanced-data-structures/68-hash-table-chaining/`
 - [ ] 69. graph-adjacency-list — `07-advanced-data-structures/69-graph-adjacency-list/`
