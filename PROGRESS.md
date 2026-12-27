@@ -180,8 +180,8 @@ None repeat or closely resemble an existing program.
 
 - [ ] 81. sqlite-contacts-db — `09-databases-and-networking/81-sqlite-contacts-db/`
 - [ ] 82. sqlite-products-crud — `09-databases-and-networking/82-sqlite-products-crud/`
-- [ ] 83. tcp-echo-server-client — `09-databases-and-networking/83-tcp-echo-server-client/`
-- [ ] 84. udp-local-chat — `09-databases-and-networking/84-udp-local-chat/`
+- [x] 83. tcp-echo-server-client — `09-databases-and-networking/83-tcp-echo-server-client/`
+- [x] 84. udp-local-chat — `09-databases-and-networking/84-udp-local-chat/`
 - [ ] 85. http-server-from-scratch — `09-databases-and-networking/85-http-server-from-scratch/`
 - [ ] 86. urllib-http-client — `09-databases-and-networking/86-urllib-http-client/`
 - [ ] 87. sqlite-student-db — `09-databases-and-networking/87-sqlite-student-db/`
