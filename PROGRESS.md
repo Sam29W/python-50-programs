@@ -168,9 +168,9 @@ None repeat or closely resemble an existing program.
 - [x] 71. timing-decorator — `08-advanced-python/71-timing-decorator/`
 - [x] 72. retry-decorator — `08-advanced-python/72-retry-decorator/`
 - [x] 73. fibonacci-generator — `08-advanced-python/73-fibonacci-generator/`
-- [ ] 74. prime-generator — `08-advanced-python/74-prime-generator/`
-- [ ] 75. file-timer-context-manager — `08-advanced-python/75-file-timer-context-manager/`
-- [ ] 76. temp-directory-context-manager — `08-advanced-python/76-temp-directory-context-manager/`
+- [x] 74. prime-generator — `08-advanced-python/74-prime-generator/`
+- [x] 75. file-timer-context-manager — `08-advanced-python/75-file-timer-context-manager/`
+- [x] 76. temp-directory-context-manager — `08-advanced-python/76-temp-directory-context-manager/`
 - [ ] 77. asyncio-concurrent-tasks — `08-advanced-python/77-asyncio-concurrent-tasks/`
 - [ ] 78. asyncio-task-pool — `08-advanced-python/78-asyncio-task-pool/`
 - [ ] 79. threading-producer-consumer — `08-advanced-python/79-threading-producer-consumer/`
