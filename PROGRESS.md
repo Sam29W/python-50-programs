@@ -165,7 +165,7 @@ None repeat or closely resemble an existing program.
 
 ### 08-advanced-python (programs 71-80)
 
-- [ ] 71. timing-decorator — `08-advanced-python/71-timing-decorator/`
+- [x] 71. timing-decorator — `08-advanced-python/71-timing-decorator/`
 - [ ] 72. retry-decorator — `08-advanced-python/72-retry-decorator/`
 - [ ] 73. fibonacci-generator — `08-advanced-python/73-fibonacci-generator/`
 - [ ] 74. prime-generator — `08-advanced-python/74-prime-generator/`
