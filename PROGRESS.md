@@ -158,9 +158,9 @@ None repeat or closely resemble an existing program.
 - [x] 64. doubly-linked-list — `07-advanced-data-structures/64-doubly-linked-list/`
 - [x] 65. binary-search-tree — `07-advanced-data-structures/65-binary-search-tree/`
 - [x] 66. min-heap-priority-queue — `07-advanced-data-structures/66-min-heap-priority-queue/`
-- [ ] 67. trie-prefix-tree — `07-advanced-data-structures/67-trie-prefix-tree/`
-- [ ] 68. hash-table-chaining — `07-advanced-data-structures/68-hash-table-chaining/`
-- [ ] 69. graph-adjacency-list — `07-advanced-data-structures/69-graph-adjacency-list/`
+- [x] 67. trie-prefix-tree — `07-advanced-data-structures/67-trie-prefix-tree/`
+- [x] 68. hash-table-chaining — `07-advanced-data-structures/68-hash-table-chaining/`
+- [x] 69. graph-adjacency-list — `07-advanced-data-structures/69-graph-adjacency-list/`
 - [ ] 70. disjoint-set-union — `07-advanced-data-structures/70-disjoint-set-union/`
 
 ### 08-advanced-python (programs 71-80)
