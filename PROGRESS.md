@@ -161,7 +161,7 @@ None repeat or closely resemble an existing program.
 - [x] 67. trie-prefix-tree — `07-advanced-data-structures/67-trie-prefix-tree/`
 - [x] 68. hash-table-chaining — `07-advanced-data-structures/68-hash-table-chaining/`
 - [x] 69. graph-adjacency-list — `07-advanced-data-structures/69-graph-adjacency-list/`
-- [ ] 70. disjoint-set-union — `07-advanced-data-structures/70-disjoint-set-union/`
+- [x] 70. disjoint-set-union — `07-advanced-data-structures/70-disjoint-set-union/`
 
 ### 08-advanced-python (programs 71-80)
 
