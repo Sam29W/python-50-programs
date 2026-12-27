@@ -140,11 +140,11 @@ None repeat or closely resemble an existing program.
 ### 06-algorithms (programs 51-60)
 
 - [x] 51. merge-sort — `06-algorithms/51-merge-sort/`
-- [ ] 52. quick-sort — `06-algorithms/52-quick-sort/`
-- [ ] 53. insertion-sort — `06-algorithms/53-insertion-sort/`
+- [x] 52. quick-sort — `06-algorithms/52-quick-sort/`
+- [x] 53. insertion-sort — `06-algorithms/53-insertion-sort/`
 - [ ] 54. selection-sort — `06-algorithms/54-selection-sort/`
 - [ ] 55. kadanes-algorithm — `06-algorithms/55-kadanes-algorithm/`
-- [ ] 56. longest-common-subsequence — `06-algorithms/56-longest-common-subsequence/`
+- [x] 56. longest-common-subsequence — `06-algorithms/56-longest-common-subsequence/`
 - [ ] 57. coin-change — `06-algorithms/57-coin-change/`
 - [ ] 58. depth-first-search — `06-algorithms/58-depth-first-search/`
 - [ ] 59. breadth-first-search — `06-algorithms/59-breadth-first-search/`
